@@ -55,7 +55,7 @@ This project implements a smart home appliance control system using the LPC2129 
 ## Project Demonstration
 
 ### Working Image
-![Project Working](project_demo.mp4.jpeg)
+[View Working Image](project_demo.mp4.jpeg)
 
 ### Working Video
 [Watch Project Demonstration](project_working.webp.mp4)
