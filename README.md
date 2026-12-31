@@ -52,11 +52,13 @@ This project implements a smart home appliance control system using the LPC2129 
 - Independent bulb and fan operation.
   ## Project Demonstration
 
+## Project Demonstration
+
 ### Working Image
-![Project Working](project_working.webp)
+![Project Working](project_demo.mp4.jpeg)
 
 ### Working Video
-[Watch Project Demonstration](project_demo.mp4)
+[Watch Project Demonstration](project_working.webp.mp4)
 
 Author
 Muhammed Basil K
