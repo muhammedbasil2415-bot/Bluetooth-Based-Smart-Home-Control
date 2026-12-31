@@ -50,6 +50,13 @@ This project implements a smart home appliance control system using the LPC2129 
 - Wireless appliance control using Bluetooth.
 - Manual switch-based control.
 - Independent bulb and fan operation.
+  ## Project Demonstration
+
+### Working Image
+![Project Working](project_working.webp)
+
+### Working Video
+[Watch Project Demonstration](project_demo.mp4)
 
 Author
 Muhammed Basil K
